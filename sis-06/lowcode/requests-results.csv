@@ -1,0 +1,11 @@
+Case,Room,Start,Duration,start_min,dur_min,end_min,Result,approved?,Expected,Match
+T1,A102,09:00,60,540,60,600,APPROVED A102 09:00-10:00,1,APPROVED A102 09:00-10:00,PASS
+T2,A102,08:00,30,480,30,510,APPROVED A102 08:00-08:30,1,APPROVED A102 08:00-08:30,PASS
+T3,A102,18:00,120,1080,120,1200,APPROVED A102 18:00-20:00,1,APPROVED A102 18:00-20:00,PASS
+T4,A102,19:30,60,1170,60,1230,REJECTED: Outside opening hours 08:00-20:00,0,REJECTED: Outside opening hours 08:00-20:00,PASS
+T5,A101,10:15,60,,60,,REJECTED: Start must be HH:MM on :00 or :30,0,REJECTED: Start must be HH:MM on :00 or :30,PASS
+T6,A102,12:00,2.5,720,,,REJECTED: Duration must be 30-180 minutes in steps of 30,0,REJECTED: Duration must be 30-180 minutes in steps of 30,PASS
+T7,A101,10:30,60,630,60,690,REJECTED: Room already booked at that time,0,REJECTED: Room already booked at that time,PASS
+T8a,B201,08:00,60,480,60,540,APPROVED B201 08:00-09:00,1,APPROVED B201 08:00-09:00,PASS
+T8b,B201,08:00,60,480,60,540,REJECTED: Room already booked at that time,0,REJECTED: Room already booked at that time,PASS
+T9,Z999,09:00,60,540,60,600,REJECTED: Unknown room,0,REJECTED: Unknown room,PASS
